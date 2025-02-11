@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-02-11",
+  "vars": {
+    "DATABASE_URL":"prisma://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcGlfa2V5IjoiYzU3YTZlZGYtOGYwZi00NTk3LTlhMzctOTJjMTNiOTcwZGIzIiwidGVuYW50X2lkIjoiYzhjMzZkYmRlMjk5Mjk2YWM0ZTU3ZDkxNDAyZjUzOTYwNjg1ODY2ZTE3ZTMyNzBkZTMwMTlmYjQzY2NkMmQ1NCIsImludGVybmFsX3NlY3JldCI6ImU5MDQwNDdhLWFiZTgtNDE2MC05MTAxLTE4ODY4MTRlOWI2MSJ9.xTJ4Xeevj7DnQ_0ohmNi7uW3dGjf10Q8WG-nOLFPmhA",
+    "JWT_SECRET":"mysecretkey"
+  }
+}
+  
